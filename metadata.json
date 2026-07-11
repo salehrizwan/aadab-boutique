@@ -1,0 +1,6 @@
+{
+  "name": "Aadab Boutique",
+  "description": "A premium Pakistani female clothing brand featuring elegant ready-to-wear edits, order tracking, customer feedback, and interactive online payment checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
